@@ -1,0 +1,28 @@
+.article {
+    flex: 7;
+}
+aside {
+    flex: 1;
+}
+.item {
+    display: flex;
+}
+.icon {
+    width: 64px;
+    height: 64px;
+    margin: auto 20px;
+}
+h2 {
+    text-align: left;
+}
+h3 {
+    margin: 10px 0;
+}
+.category {
+    padding-bottom: 20px;
+    border-bottom: 4px solid var(--dark_color);
+}
+.item {
+    padding: 20px 0;
+    border-bottom: 2px dashed var(--dark_color);
+}

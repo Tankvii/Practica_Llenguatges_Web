@@ -13,7 +13,7 @@
     color: var(--dark_color);
 }
 body {
-    background-color: var(--bkg_color);
+    background-color: var(--dark_color);
 }
 .title {
     font-family: monospace;
@@ -30,14 +30,15 @@ body {
     width: 1200px;
     max-width: 100%;
     border: 10px var(--border_color);
-    border-style: groove;
+    border-style: ridge;
+    background-color: var(--bkg_color);
 }
 .main_header{
     display: flex;
     padding: 20px 40px;
 }
-h2, h3 {
-    margin: 20px 0;
+main {
+    display: flex;
 }
 h1 {
     font-size: 32px;
@@ -47,9 +48,11 @@ h1 {
 h2{
     text-align: center;
     font-size: 24px;
+    margin: 20px 0;
 }
 h3 {
     font-size: 16px;
+    margin: 20px 0;
 }
 ul {
     margin-left: auto;
@@ -66,19 +69,7 @@ a {
     font-weight: bold;
     font-size: 16px;
 }
-.actual {
+.actual_page {
     color: var(--disabled_color);
     pointer-events: none;
-}
-main {
-    display: flex;
-}
-.profile {
-    flex: 2;
-}
-.description {
-    flex: 5;
-}
-aside {
-    flex: 1;
 }

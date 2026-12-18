@@ -1,0 +1,12 @@
+.gallery {
+    flex: 7;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+aside {
+    flex: 1;
+}
+.image img {
+    width: 128px;
+}

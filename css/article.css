@@ -1,0 +1,11 @@
+.article {
+    flex: 7;
+}
+aside {
+    flex: 1;
+}
+.article img {
+    width: 256px;
+    height: 256px;
+    float: right;
+}

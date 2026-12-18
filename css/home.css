@@ -1,0 +1,14 @@
+.profile {
+    flex: 2;
+}
+.description {
+    flex: 5;
+}
+aside {
+    flex: 1;
+    max-width: 256px;
+}
+.profile img {
+    height: 256px;
+    width: 256px;
+}
