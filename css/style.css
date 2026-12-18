@@ -1,22 +1,36 @@
+:root {
+    --bkg_color: #e2cea7;
+    --dark_color: #563426;
+    --accent_color1: #567d89;
+    --accent_color2: #a11d58;
+    --border_color: #f7e9cd;
+    --disabled_color: #bd8252;
+}
 * {
     margin: 0;
     padding: 0;
     font-family: sans-serif;
+    color: var(--dark_color);
+}
+body {
+    background-color: var(--bkg_color);
 }
 .title {
     font-family: monospace;
+    color: var(--accent_color1);
 }
-.profile, .description, aside, footer {
+.inner_container {
     padding: 20px 40px;
     margin: 5px;
-    border: 2px solid black;
+    border: 2px solid var(--dark_color);
 }
 .container {
     margin: 0 auto;
     padding: 5px;
     width: 1200px;
     max-width: 100%;
-    border: 2px solid black;
+    border: 10px var(--border_color);
+    border-style: groove;
 }
 .main_header{
     display: flex;
@@ -27,6 +41,8 @@ h2, h3 {
 }
 h1 {
     font-size: 32px;
+    color: #a11d58;
+    font-family: monospace;
 }
 h2{
     text-align: center;
@@ -49,7 +65,10 @@ a {
     text-decoration: none;
     font-weight: bold;
     font-size: 16px;
-    color: black;
+}
+.actual {
+    color: var(--disabled_color);
+    pointer-events: none;
 }
 main {
     display: flex;
